@@ -9,7 +9,7 @@ const dimText    = 'rgba(240,236,228,0.6)';
 const faintText  = 'rgba(240,236,228,0.28)';
 
 const S1 = 'rgba(140,200,120,0.85)';  // Section 1: Discover Healing — soft green
-const S2 = 'rgba(100,160,220,0.85)';  // Section 2: Choose Your Guide — sky blue
+const S2 = 'rgba(100,160,220,0.85)';  // Section 2: Recognize Source Versus Control Matrix — sky blue
 const S3 = 'rgba(180,140,220,0.85)';  // Section 3: Align and Activate — soft violet
 const S4 = 'rgba(255,190,80,0.85)';   // Section 4: Become the Hero — warm gold
 const connections = [
@@ -25,7 +25,7 @@ const connections = [
   { from: 'interpersonal', to: 'four-agreements',  color: S1 },
   { from: 'societal',      to: 'four-agreements',  color: S1 },
   { from: 'societal',      to: 'three-keys',       color: S1 },
-  // Section 2 — Choose Your Guide (blue)
+  // Section 2 — Recognize Source Versus Control Matrix (blue)
   { from: 'source',        to: 'four-meditations', color: S2 },
   { from: 'source',        to: 'four-agreements',  color: S2 },
   { from: 'control',       to: 'four-enemies',     color: S2 },
@@ -142,7 +142,7 @@ const ANCHOR_POSTER = {
 // Section headers jump to the poster of their first item.
 const SECTION_POSTER = {
   'Discover Healing': 'three-healings',
-  'Choose Your Guide': 'source-vs-control',
+  'Recognize Source Versus Control Matrix': 'source-vs-control',
   'Align and Activate': 'quiet-the-ego',
   'Become the Hero': 'heros-journey',
 };
@@ -364,7 +364,7 @@ export default function LifeViewMaster() {
         <div style={{ position: 'absolute', top: 0, left: '50%', transform: 'translateX(-50%)', width: '55vw', height: '8vh', background: 'radial-gradient(ellipse at center top, rgba(201,168,76,0.06) 0%, transparent 70%)', pointerEvents: 'none' }} />
         <div style={{ fontSize: 'clamp(13px, 1.1vw, 15px)', letterSpacing: '0.32em', color: goldDim, textTransform: 'uppercase', marginBottom: '0.5vh', fontFamily: "'Cinzel', serif", fontWeight: 300 }}>Higher Power Sedona</div>
         <h1 style={{ fontFamily: "'Playfair Display', serif", fontStyle: 'italic', fontSize: 'clamp(38px, 7vw, 80px)', fontWeight: 400, color: cream, margin: '0', lineHeight: 1.0 }}>LifeView</h1>
-        <div style={{ fontFamily: "'Cinzel', serif", fontSize: 'clamp(13px, 1.1vw, 15px)', letterSpacing: '0.26em', color: goldDim, textTransform: 'uppercase', marginBottom: '0.8vh', marginTop: 'calc(0.5vh + 12px)' }}>A Complete Field Guide</div>
+        <div style={{ fontFamily: "'Cinzel', serif", fontSize: 'clamp(13px, 1.1vw, 15px)', letterSpacing: '0.26em', color: goldDim, textTransform: 'uppercase', marginBottom: '0.8vh', marginTop: 'calc(0.5vh + 12px)' }}>A Basic Field Guide</div>
         <div style={{ width: '100%', display: 'flex', gap: 0, padding: '0 2vw', boxSizing: 'border-box', marginTop: '0.3vh' }}>
           <div style={{ flex: '0 0 52%', fontStyle: 'italic', fontSize: 'clamp(15px, 1.5vw, 20px)', fontWeight: 300, color: faintText, lineHeight: 1.6, textAlign: 'right', paddingRight: 'clamp(16px, 3vw, 52px)' }}>
             <span style={{ color: goldDim }}>LifeView</span> is a way of living that brings happiness, connection, and meaning.
@@ -397,7 +397,7 @@ export default function LifeViewMaster() {
 
           {/* S2: 2 items */}
           <div style={{ flex: 3, paddingTop: '1vh', paddingBottom: '1vh', borderBottom: `1px solid ${goldFaint}` }}>
-            <SectionHeader num="2" title="Choose Your Guide" />
+            <SectionHeader num="2" title="Recognize Source Versus Control Matrix" />
             <div style={{ paddingLeft: '3vw' }}>
               <Step right id="source" label="Source"                                dotColor="rgba(90,140,196,0.9)" />
               <Step right id="control" label="Control Matrix" dotColor="rgba(180,60,60,0.9)"  />
