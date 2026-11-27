@@ -142,7 +142,7 @@ const ANCHOR_POSTER = {
 // Section headers jump to the poster of their first item.
 const SECTION_POSTER = {
   'Discover Healing': 'three-healings',
-  'Recognize Source Versus Control Matrix': 'source-vs-control',
+  'Recognize Source vs. Control Matrix': 'source-vs-control',
   'Align and Activate': 'quiet-the-ego',
   'Become the Hero': 'heros-journey',
 };
@@ -397,7 +397,7 @@ export default function LifeViewMaster() {
 
           {/* S2: 2 items */}
           <div style={{ flex: 3, paddingTop: '1vh', paddingBottom: '1vh', borderBottom: `1px solid ${goldFaint}` }}>
-            <SectionHeader num="2" title="Recognize Source Versus Control Matrix" />
+            <SectionHeader num="2" title="Recognize Source vs. Control Matrix" />
             <div style={{ paddingLeft: '3vw' }}>
               <Step right id="source" label="Source"                                dotColor="rgba(90,140,196,0.9)" />
               <Step right id="control" label="Control Matrix" dotColor="rgba(180,60,60,0.9)"  />
