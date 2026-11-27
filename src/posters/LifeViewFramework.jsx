@@ -367,7 +367,7 @@ export default function LifeViewMaster() {
         <div style={{ fontFamily: "'Cinzel', serif", fontSize: 'clamp(13px, 1.1vw, 15px)', letterSpacing: '0.26em', color: goldDim, textTransform: 'uppercase', marginBottom: '0.8vh', marginTop: 'calc(0.5vh + 12px)' }}>A Basic Field Guide</div>
         <div style={{ width: '100%', display: 'flex', gap: 0, padding: '0 2vw', boxSizing: 'border-box', marginTop: '0.3vh' }}>
           <div style={{ flex: '0 0 52%', fontStyle: 'italic', fontSize: 'clamp(15px, 1.5vw, 20px)', fontWeight: 300, color: faintText, lineHeight: 1.6, textAlign: 'right', paddingRight: 'clamp(16px, 3vw, 52px)' }}>
-            <span style={{ color: goldDim }}>LifeView</span> is a way of living that brings happiness, connection, and meaning.
+            <span style={{ color: goldDim }}>LifeView</span> is a model to understand people and the world. {"“"}All models are wrong, but some are useful.{"”"} Take what resonates, let the rest go.
           </div>
           <div style={{ width: 1, background: goldBorder, flexShrink: 0 }} />
           <div style={{ flex: 1, fontStyle: 'italic', fontSize: 'clamp(15px, 1.5vw, 20px)', fontWeight: 300, color: faintText, lineHeight: 1.6, paddingLeft: 'clamp(16px, 3vw, 52px)', textAlign: 'left' }}>
