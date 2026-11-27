@@ -152,7 +152,7 @@ const FourHorsemenPoster = () => {
         {/* Footer */}
         <div style={{ textAlign: "center", position: "relative", zIndex: 1 }}>
           <div style={{ fontSize: "clamp(12px, 1.6vw, 18px)", color: "rgba(255,255,255,0.2)", letterSpacing: "0.25em", textTransform: "uppercase", fontFamily: "'Helvetica Neue', Helvetica, Arial, sans-serif", fontWeight: 300 }}>
-            <a href="https://www.amazon.com/dp/0593579658" target="_blank" rel="noopener noreferrer" style={{ color: "inherit", textDecoration: "underline", textUnderlineOffset: "3px" }}>From John & Julie Gottman</a> — <span style={{ whiteSpace: "nowrap" }}>adapted for LifeView</span>
+            <a href="https://www.amazon.com/dp/0593579658" target="_blank" rel="noopener noreferrer" style={{ color: "inherit", textDecoration: "none" }}>From John & Julie Gottman</a> — <span style={{ whiteSpace: "nowrap" }}>adapted for LifeView</span>
           </div>
           <div style={{ fontSize: "clamp(12px, 1.5vw, 16px)", color: "rgba(255,255,255,0.25)", marginTop: "clamp(4px, 0.6vh, 8px)", letterSpacing: "0.15em", fontFamily: "'Helvetica Neue', Helvetica, Arial, sans-serif", fontWeight: 300 }}>
             <a href="https://www.higherpowersedona.org" target="_blank" rel="noopener noreferrer" style={{ color: "inherit", textDecoration: "none" }}>higherpowersedona.org</a>
