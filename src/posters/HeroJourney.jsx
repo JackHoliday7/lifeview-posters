@@ -171,7 +171,7 @@ export default function SovereignHerosJourney() {
           marginBottom: 'clamp(4px, 0.5vh, 8px)',
           fontWeight: 300,
         }}>
-          From Jot Gopal — adapted for LifeView
+          From Jot Gopal — <span style={{ whiteSpace: "nowrap" }}>adapted for LifeView</span>
         </div>
         <div style={{
           fontSize: 'clamp(10px, 1.3vw, 14px)',

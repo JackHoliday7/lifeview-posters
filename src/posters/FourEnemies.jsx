@@ -145,7 +145,7 @@ export default function FourEnemies() {
           The battle never ends. But you get better at fighting.
         </div>
         <div style={{ fontSize: "clamp(12px, 1.6vw, 18px)", color: "rgba(200,140,120,0.25)", letterSpacing: "0.25em", textTransform: "uppercase", fontFamily: "'Helvetica Neue', Helvetica, Arial, sans-serif", fontWeight: 300, marginBottom: "clamp(4px, 0.5vh, 8px)" }}>
-          From Don Juan via Carlos Castaneda &#x2014; adapted for LifeView
+          <a href="https://www.amazon.com/dp/0520217578" target="_blank" rel="noopener noreferrer" style={{ color: "inherit", textDecoration: "underline", textUnderlineOffset: "3px" }}>From Don Juan via Carlos Castaneda</a> &#x2014; <span style={{ whiteSpace: "nowrap" }}>adapted for LifeView</span>
         </div>
         <div style={{ fontSize: "clamp(10px, 1.3vw, 14px)", color: "rgba(200,140,120,0.2)", letterSpacing: "0.18em", fontFamily: "'Helvetica Neue', Helvetica, Arial, sans-serif", fontWeight: 300 }}><a href="https://www.higherpowersedona.org" target="_blank" rel="noopener noreferrer" style={{ color: "inherit", textDecoration: "none" }}>higherpowersedona.org</a></div>
       </div>

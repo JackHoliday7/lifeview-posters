@@ -142,7 +142,7 @@ export default function ThreeKeys() {
           Simple doesn't mean easy. But practice this, and watch everything shift.
         </div>
         <div style={{ fontSize: "clamp(11px, 1.4vw, 16px)", color: "rgba(160,190,210,0.25)", letterSpacing: "0.3em", textTransform: "uppercase", fontFamily: "'Helvetica Neue', Helvetica, Arial, sans-serif", fontWeight: 300, marginBottom: "clamp(4px, 0.5vh, 8px)" }}>
-          From Marshall Rosenberg &#x2014; adapted for LifeView
+          <a href="https://www.amazon.com/dp/189200528X" target="_blank" rel="noopener noreferrer" style={{ color: "inherit", textDecoration: "underline", textUnderlineOffset: "3px" }}>From Marshall Rosenberg</a> &#x2014; <span style={{ whiteSpace: "nowrap" }}>adapted for LifeView</span>
         </div>
         <div style={{ fontSize: "clamp(10px, 1.3vw, 14px)", color: "rgba(160,190,210,0.2)", letterSpacing: "0.18em", fontFamily: "'Helvetica Neue', Helvetica, Arial, sans-serif", fontWeight: 300 }}><a href="https://www.higherpowersedona.org" target="_blank" rel="noopener noreferrer" style={{ color: "inherit", textDecoration: "none" }}>higherpowersedona.org</a></div>
       </div>
